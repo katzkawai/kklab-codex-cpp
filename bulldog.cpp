@@ -1,4 +1,5 @@
 // A self-contained CPU ray tracer. All geometry and animation are authored in C++.
+#include "gait.h"
 #include <algorithm>
 #include <array>
 #include <atomic>
@@ -162,9 +163,10 @@ Scene dog(double t) {
     Material pink{{0.25,0.11,0.093}},nose{{0.016,0.013,0.012},0.28,0.25,false};
     Material eye{{0.009,0.006,0.004},0.72,0.065,false},iris{{0.11,0.049,0.016},0.5,0.12,false};
     Material black{{0.005,0.004,0.003},0.04,0.7,false},tongue{{0.49,0.16,0.19},0.12,0.38,false};
-    double walk=1.0-std::clamp((t-3.5)/1.2,0.0,1.0);
-    double phase=t*2*pi*1.35,bob=0.025*walk*std::cos(2*phase)+0.008*std::sin(t*3.8);
-    double shift=0.12*std::sin(t*0.8);
+    const auto motion=animation::walk(t);
+    double phase=motion.cycles*2*pi;
+    double bob=0.025*motion.activity*std::cos(2*phase)+0.008*std::sin(t*3.8);
+    double shift=motion.bodyZ;
     auto body=[&](V c,V r,Material m,Basis b=Basis{}){c.y+=bob;c.z+=shift;s.ell(c,r,m,b);};
     body({0,0.97,-0.42},{0.48,0.51,0.84},fawn);
     body({0,1.06,0.12},{0.50,0.55,0.51},fawn);
@@ -172,8 +174,10 @@ Scene dog(double t) {
     body({0,1.37,0.42},{0.41,0.40,0.40},fawn);
     for(int side:{-1,1}) {
         for(int front:{0,1}) {
-            double p=phase+(side==1?pi:0)+(front?0:pi),swing=walk*0.19*std::cos(p);
-            double lift=walk*0.14*std::max(0.0,std::sin(p));
+            double offset=((side==1) != (front==0)) ? 0.5 : 0.0;
+            const auto foot=animation::paw(motion.cycles,offset);
+            double swing=foot.worldZ-shift;
+            double lift=foot.lift;
             double x=side*(front?0.34:0.35),z=(front?0.22:-0.94)+shift;
             V shoulder{x,front?0.85+bob:0.81+bob,z};
             V ankle{x,0.22+lift,z+swing};
