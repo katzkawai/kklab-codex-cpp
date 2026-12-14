@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta name="description" content="C++で描く、フレンチブルドッグの小さな日常。歩く、まばたきする、首を傾ける。8秒のオリジナル3Dアニメーション。">
+  <meta property="og:title" content="小さな一歩。 — French Bulldog / C++ Animation">
+  <meta property="og:description" content="歩く、まばたきする、首を傾ける。C++で描く8秒のフレンチブルドッグ。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://katzkawai.github.io/kklab-codex-cpp/output/preview.png">
+  <title>小さな一歩。 | French Bulldog — C++ Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#film">動画へ移動</a>
+  <header class="header wrap">
+    <a class="brand" href="./" aria-label="Frenchie Studio ホーム"><span class="brand-mark" aria-hidden="true">f.</span> FRENCHIE STUDIO</a>
+    <a class="source-link" href="https://github.com/katzkawai/kklab-codex-cpp">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="eyebrow"><span></span> A LITTLE LIFE, RENDERED IN C++</p>
+        <h1 id="title">小さな一歩。<br><span>しぐさに、命を。</span></h1>
+      </div>
+      <p class="intro-copy">ぴんと立った耳、短い鼻、ころんとした体。<br>フレンチブルドッグの何気ないしぐさを、<br>コードから生まれた8秒の映像に。</p>
+    </section>
+    <section class="film" id="film" aria-label="フレンチブルドッグの動画">
+      <div class="film-top"><span>01 / FRENCH BULLDOG</span><span>AN ORIGINAL 3D STUDY</span></div>
+      <video controls loop playsinline preload="metadata" poster="output/preview.png" width="960" height="540" aria-label="フレンチブルドッグが歩き、立ち止まって首を傾ける8秒の無音3Dアニメーション" aria-describedby="film-description">
+        <source src="output/french_bulldog.mp4" type="video/mp4">
+        お使いのブラウザでは動画を再生できません。<a href="output/french_bulldog.mp4">MP4をダウンロード</a>してご覧ください。
+      </video>
+      <div class="film-bottom"><p id="film-description">歩いて、立ち止まって、少し首をかしげる。<span>音声なし・ループ再生</span></p><a href="output/french_bulldog.mp4" download>動画を保存 <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section class="details" aria-labelledby="details-title">
+      <div class="details-heading"><p class="eyebrow">BEHIND THE LITTLE MOMENTS</p><h2 id="details-title">見ていたくなる、<br>小さなしぐさ。</h2><p>実写ではなく、形をシンプルに整えた3D CG。<br>細かな動きと柔らかな光を重ねています。</p></div>
+      <div class="features">
+        <article><span class="number">01</span><div><h3>動きのリズム</h3><p>短い脚で歩き、ゆっくり立ち止まる。体の上下動と呼吸が、静かな時間にも表情を添えます。</p></div></article>
+        <article><span class="number">02</span><div><h3>ふとした表情</h3><p>まばたき、耳の揺れ、首の傾き。目と鼻のハイライトが、顔の立体感を引き立てます。</p></div></article>
+        <article><span class="number">03</span><div><h3>柔らかな質感</h3><p>フォーン色の毛並み、胸元の白、足元に広がる影。温かい色調のスタジオに仕上げました。</p></div></article>
+      </div>
+    </section>
+    <section class="specs" aria-label="動画の仕様"><div><strong>08<span> sec</span></strong><p>DURATION</p></div><div><strong>24<span> fps</span></strong><p>FRAME RATE</p></div><div><strong>960 × 540</strong><p>RESOLUTION</p></div><div><strong>C++<span> 17</span></strong><p>RENDERED LOCALLY</p></div></section>
+    <section class="code" aria-labelledby="code-title"><div><p class="eyebrow">FROM CODE TO MOTION</p><h2 id="code-title">この映像を、手元で。</h2><p>形状も動きも、C++から生成。<br>ビルド手順とソースコードを公開しています。</p></div><a class="button" href="https://github.com/katzkawai/kklab-codex-cpp#readme">README・ソースを見る <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="wrap footer"><span>FRENCHIE STUDIO / KKLAB</span><span>MADE WITH C++ &amp; A LITTLE CURIOSITY.</span></footer>
+</body>
+</html>

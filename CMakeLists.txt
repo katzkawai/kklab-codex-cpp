@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.16)
+project(cpp_animation LANGUAGES CXX)
+
+option(BUILD_CUBE "Build the original X11/OpenGL cube demo" ON)
+if(BUILD_CUBE)
+    find_package(OpenGL REQUIRED)
+    find_package(X11 REQUIRED)
+    add_executable(moving_cube main.cpp)
+    target_compile_features(moving_cube PRIVATE cxx_std_17)
+    target_compile_options(moving_cube PRIVATE -Wall -Wextra -Wpedantic)
+    target_link_libraries(moving_cube PRIVATE OpenGL::GL X11::X11)
+endif()
+
+find_package(Threads REQUIRED)
+add_executable(bulldog_render bulldog.cpp)
+target_compile_features(bulldog_render PRIVATE cxx_std_17)
+target_compile_options(bulldog_render PRIVATE -Wall -Wextra -Wpedantic)
+target_link_libraries(bulldog_render PRIVATE Threads::Threads)
