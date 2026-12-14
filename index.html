@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f0e8">
-  <meta name="description" content="C++で描く、フレンチブルドッグの小さな日常。歩く、まばたきする、首を傾ける。8秒のオリジナル3Dアニメーション。">
+  <meta name="description" content="C++で描く、フレンチブルドッグの小さな日常。8秒のオリジナル3Dアニメーションと、Canvaで作成した参考動画を紹介します。">
   <meta property="og:title" content="小さな一歩。 — French Bulldog / C++ Animation">
   <meta property="og:description" content="歩く、まばたきする、首を傾ける。C++で描く8秒のフレンチブルドッグ。">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://katzkawai.github.io/kklab-codex-cpp/output/preview.png?v=forward-v2">
   <title>小さな一歩。 | French Bulldog — C++ Animation</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=canva-reference-v1">
 </head>
 <body>
   <a class="skip" href="#film">動画へ移動</a>
@@ -24,7 +24,7 @@
         <p class="eyebrow"><span></span> A LITTLE LIFE, RENDERED IN C++</p>
         <h1 id="title">小さな一歩。<br><span>しぐさに、命を。</span></h1>
       </div>
-      <p class="intro-copy">ぴんと立った耳、短い鼻、ころんとした体。<br>フレンチブルドッグの何気ないしぐさを、<br>コードから生まれた8秒の映像に。</p>
+      <p class="intro-copy">ぴんと立った耳、短い鼻、ころんとした体。<br>フレンチブルドッグの何気ないしぐさを、<br>コードから生まれた8秒の映像に。<a class="reference-jump" href="#reference">Canvaの参考動画を見る <span aria-hidden="true">↓</span></a></p>
     </section>
     <section class="film" id="film" aria-label="フレンチブルドッグの動画">
       <div class="film-top"><span>01 / FRENCH BULLDOG</span><span>AN ORIGINAL 3D STUDY</span></div>
@@ -43,6 +43,19 @@
       </div>
     </section>
     <section class="specs" aria-label="動画の仕様"><div><strong>08<span> sec</span></strong><p>DURATION</p></div><div><strong>24<span> fps</span></strong><p>FRAME RATE</p></div><div><strong>960 × 540</strong><p>RESOLUTION</p></div><div><strong>C++<span> 17</span></strong><p>RENDERED LOCALLY</p></div></section>
+    <section class="reference" id="reference" aria-labelledby="reference-title">
+      <p class="eyebrow">REFERENCE FILM / CANVA</p>
+      <h2 id="reference-title">Canvaで作成した参考動画</h2>
+      <p class="reference-copy">「フレンチブルドッグの小さな一歩 — 前進する8秒」。<br>同じキャラクターをもとに、Canvaで生成した映像です。</p>
+      <div class="film">
+        <div class="film-top"><span>02 / CANVA REFERENCE</span><a href="https://www.canva.com/V/VAHdu5IW0aI">Canvaで開く <span aria-hidden="true">↗</span></a></div>
+        <video controls playsinline preload="metadata" poster="output/canva_preview.jpg" width="1280" height="720" aria-label="Canvaで作成した参考動画：フレンチブルドッグの小さな一歩 — 前進する8秒" aria-describedby="reference-description">
+          <source src="output/canva_french_bulldog.mp4" type="video/mp4">
+          お使いのブラウザでは動画を再生できません。<a href="output/canva_french_bulldog.mp4">参考動画のMP4をダウンロード</a>してご覧ください。
+        </video>
+        <div class="film-bottom"><p id="reference-description">Canvaで生成した参考映像<span>1280 × 720・約8秒</span></p><a href="output/canva_french_bulldog.mp4" download="フレンチブルドッグの小さな一歩 — 前進する8秒.mp4">参考動画を保存 <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </section>
     <section class="code" aria-labelledby="code-title"><div><p class="eyebrow">FROM CODE TO MOTION</p><h2 id="code-title">この映像を、手元で。</h2><p>形状も動きも、C++から生成。<br>ビルド手順とソースコードを公開しています。</p></div><a class="button" href="https://github.com/katzkawai/kklab-codex-cpp#readme">README・ソースを見る <span aria-hidden="true">↗</span></a></section>
   </main>
   <footer class="wrap footer"><span>FRENCHIE STUDIO / KKLAB</span><span>MADE WITH C++ &amp; A LITTLE CURIOSITY.</span></footer>
